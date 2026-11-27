@@ -1,16 +1,16 @@
 # Yariv N. Marmor
 
-**Research Software | Industrial Engineering & Management**
+**Research Software & Reproducible Research | Industrial Engineering & Management**
 
 Faculty member in the Department of Industrial Engineering and Management at Braude College of Engineering, Israel.
 
-My research interests include statistical methodology, measurement science, agreement and reliability, categorical and ordinal data analysis, and operations research.
+My research interests include statistical methodology, measurement science, agreement and reliability, categorical and ordinal data analysis, data science and machine learning, and operations research.
 
-This GitHub profile provides open-source research software developed as part of my academic work, including Python implementations of statistical methods and tools for optimization and simulation.
+This GitHub profile provides selected open-source research software and reproducibility packages developed as part of my academic work, including Python implementations of statistical methods, machine learning experiments, and tools for optimization and simulation.
 
-## Research Software
+## Selected Research Projects and Software
 
-The following repositories contain research software, documentation, and downloadable applications where available.
+The following repositories contain research software, reproducible experimental materials, documentation, and downloadable applications where available.
 
 ### 1. Agreement Between Classifiers
 
@@ -74,3 +74,15 @@ A Python-based research tool for comparing preference chains through cosine simi
 **Related publication:**
 
 Vanacore, A., Marmor, Y. N., & Bashkansky, E. (2019). *Some metrological aspects of preferences expressed by prioritization of alternatives*. **Measurement, 135**, 520–526. [DOI](https://doi.org/10.1016/j.measurement.2018.11.012).
+
+### 6. LC-GC Classifier Complexity
+
+**Local and global data complexity for classifier performance prediction and selection**
+
+A reproducible machine learning study investigating how local and global data complexity jointly influence classifier performance and support classifier selection. The experiment comprises 325 synthetic classification problems and 3,250 evaluations of ten classifiers, with statistical modeling, grouped cross-validation, and a classifier decision map.
+
+**[GitHub repository](https://github.com/YarivMarmor/lc-gc-classifier-complexity)** · **[Validated reproducibility package (DOI)](https://doi.org/10.5281/zenodo.24573055)** · **[Run validation in Google Colab](https://colab.research.google.com/github/YarivMarmor/lc-gc-classifier-complexity/blob/v1.0.2/notebooks/BLOBS_Validation_and_Figures_v1.ipynb)**
+
+**Related manuscript:** Marmor, Y. N., & Vanacore, A. *When Does Classifier Choice Matter? Local and Global Data Complexity for Performance Prediction and Classifier Selection* — manuscript in preparation.
+
+**Status:** Validated research reproducibility package (v1.0.2). A full rerun in the documented Google Colab environment passed all 32 verification checks.
